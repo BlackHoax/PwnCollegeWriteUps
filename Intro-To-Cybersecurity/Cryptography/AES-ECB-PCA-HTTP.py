@@ -30,7 +30,7 @@ while not flag_found:
             flag += val
             char_found = True
 
-    if char_found == False:
+    if not char_found:
         print(f"[!] Impossible to retrieve flag[{index}]")
         break
 

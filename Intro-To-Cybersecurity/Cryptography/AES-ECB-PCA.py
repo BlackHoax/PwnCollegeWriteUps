@@ -1,4 +1,5 @@
 from pwn import *
+import string
 
 index = 0
 length = 1
